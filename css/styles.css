@@ -83,7 +83,7 @@ ul, ol { margin: 0 0 1.1em; padding-left: 1.2em; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
 .brand-text strong { font-family: var(--font-head); font-size: 1.22rem; color: var(--navy); letter-spacing: -.01em; }
 .brand-text span { font-size: .68rem; letter-spacing: .09em; text-transform: uppercase; color: var(--slate); font-weight: 600; }
-.brand-logo { height: 75px; width: auto; display: block; }
+.brand-logo { height: 50px; width: auto; display: block; }
 .footer-logo-chip { display: inline-block; background: #fff; padding: 12px 16px; border-radius: 14px; box-shadow: var(--shadow); }
 .footer-logo-chip img { height: 42px; width: auto; display: block; }
 
@@ -389,7 +389,7 @@ a.card:hover .card-link::after { transform: translateX(4px); }
   .cta-band { padding: 34px 22px; }
   .event { grid-template-columns: 84px 1fr; gap: 16px; padding: 18px; }
   .brand-text span { display: none; }
-  .brand-logo { height: 63px; }
+  .brand-logo { height: 42px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
