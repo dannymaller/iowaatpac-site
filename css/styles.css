@@ -151,7 +151,7 @@ ul, ol { margin: 0 0 1.1em; padding-left: 1.2em; }
     repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 1px, transparent 1px 64px);
   mask-image: linear-gradient(180deg, transparent, #000 40%, transparent);
 }
-.hero-inner { position: relative; z-index: 1; padding: 86px 0 94px; max-width: 760px; }
+.hero-inner { position: relative; z-index: 1; padding-top: 86px; padding-bottom: 94px; max-width: 760px; }
 .eyebrow {
   display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .14em;
   text-transform: uppercase; color: var(--gold); margin-bottom: 18px;
